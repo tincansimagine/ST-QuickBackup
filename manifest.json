@@ -1,0 +1,10 @@
+{
+    "display_name": "실리 데이터 백업",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "author": "tincansimagine",
+    "version": "1.0.0",
+    "homePage": "https://github.com/tincansimagine/ST-QuickBackup"
+}
